@@ -21,6 +21,7 @@
 | `icons/` | 앱 아이콘(192·512·maskable, SVG) |
 | `tools/make_icons.py` | 아이콘 PNG 생성기 |
 | `tools/build-default.py` | `data.json` → `default-data.js` 동기화 |
+| `tools/publish.sh` | 폴백 동기화 + 커밋 + 푸시(아침 갱신용 한 줄 명령) |
 
 ## data.json 형식
 
@@ -98,11 +99,9 @@
 ## 매일 아침 갱신하는 방법
 
 ```bash
-# 1) data.json 편집
-# 2) 폴백 동기화
-python3 tools/build-default.py
-# 3) 배포
-git add -A && git commit -m "briefing: 2026-11-30" && git push
+# 1) data.json 편집 (generated_at 도 그 시각으로)
+# 2) 한 번에 폴백 동기화 + 커밋 + 푸시
+./tools/publish.sh
 ```
 
 Pages 반영은 보통 30~60초, 서비스 워커는 다음 접속에서 새 파일을 받아 갑니다.
