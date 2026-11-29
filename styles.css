@@ -316,15 +316,12 @@ button { font-family: inherit; }
 .speech::before {
   content: "";
   position: absolute;
-  top: 26px;
+  top: 21px;
   left: -6px;
-  width: 11px;
-  height: 11px;
-  background: inherit;
-  border-left: 1px solid rgba(255, 255, 255, .24);
-  border-bottom: 1px solid rgba(255, 255, 255, .24);
-  border-radius: 2px;
-  transform: rotate(45deg);
+  width: 12px;
+  height: 15px;
+  background: rgba(255, 255, 255, .2);
+  clip-path: polygon(100% 0, 100% 100%, 0 50%);
 }
 
 .speech__greeting {
@@ -509,7 +506,7 @@ button { font-family: inherit; }
 /* todo */
 .row--todo {
   display: grid;
-  grid-template-columns: 62px minmax(0, 1fr) auto;
+  grid-template-columns: 68px minmax(0, 1fr) auto;
   align-items: start;
   gap: 10px;
 }

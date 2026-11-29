@@ -86,14 +86,14 @@ def build(size, maskable=False):
         def cx(v):
             return v * scale
 
-    body_boxes = [(26, 24, 56, 100), (72, 24, 102, 100), (26, 70, 102, 100)]
+    body_boxes = [(13, 10, 47, 102), (81, 10, 115, 102), (13, 66, 115, 102)]
     mask = Image.new("L", (S, S), 0)
     d = ImageDraw.Draw(mask)
     for box in body_boxes:
         d.rounded_rectangle(
             [box[0] * shrink * scale + off, box[1] * shrink * scale + off,
              box[2] * shrink * scale + off, box[3] * shrink * scale + off],
-            radius=15 * shrink * scale, fill=255,
+            radius=17 * shrink * scale, fill=255,
         )
 
     body = vertical_gradient(S, BODY_TOP, BODY_BOTTOM)
@@ -102,25 +102,25 @@ def build(size, maskable=False):
     d = ImageDraw.Draw(img)
 
     # 눈
-    for ex in (41, 87):
-        d.ellipse([cx(ex - 7), cx(44), cx(ex + 7), cx(60)], fill=EYE_WHITE + (255,))
-    for px, gx in ((42.4, 43.6), (85.6, 86.8)):
-        d.ellipse([cx(px - 4), cx(49), cx(px + 4), cx(57)], fill=PUPIL + (255,))
-        d.ellipse([cx(gx - 1.6), cx(48.4), cx(gx + 1.6), cx(51.6)], fill=(255, 255, 255, 235))
+    for ex in (30, 98):
+        d.ellipse([cx(ex - 7.8), cx(35.8), cx(ex + 7.8), cx(54.2)], fill=EYE_WHITE + (255,))
+    for px, gx in ((31.5, 32.7), (96.5, 97.7)):
+        d.ellipse([cx(px - 4.5), cx(41.5), cx(px + 4.5), cx(50.5)], fill=PUPIL + (255,))
+        d.ellipse([cx(gx - 1.6), cx(41.6), cx(gx + 1.6), cx(44.8)], fill=(255, 255, 255, 235))
 
     # 볼
-    for bx in (33, 95):
-        d.ellipse([cx(bx - 5.4), cx(81.4), cx(bx + 5.4), cx(87.4)], fill=CHEEK + (150,))
+    for bx in (26, 102):
+        d.ellipse([cx(bx - 5.2), cx(84.9), cx(bx + 5.2), cx(93.1)], fill=CHEEK + (150,))
 
     # 입 (둥근 선)
-    pts = bezier((57, 82.6), (64, 89.2), (71, 82.6))
+    pts = bezier((56, 84.5), (64, 90.9), (72, 84.5))
     r = 1.9
     for (x, y) in pts:
         d.ellipse([cx(x) - r * scale * shrink, cx(y) - r * scale * shrink,
                    cx(x) + r * scale * shrink, cx(y) + r * scale * shrink], fill=MOUTH + (255,))
 
     # 반짝 별
-    star(d, 108, 20, 8.4, shrink * scale, STAR + (255,))
+    star(d, 109, 16, 8.4, shrink * scale, STAR + (255,))
 
     if not maskable:
         pass
