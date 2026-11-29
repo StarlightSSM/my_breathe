@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>별서리 브리핑</title>
+  <meta name="description" content="별서리가 매일 아침 수민 님의 하루를 정리해 주는 브리핑 보드">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#2563EB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1120" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="별서리">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="hero">
+      <div class="hero__top">
+        <p class="brand">
+          <span class="brand__spark" aria-hidden="true">✦</span>
+          별서리 브리핑
+        </p>
+        <div class="hero__actions">
+          <button class="iconbtn" id="theme-toggle" type="button" aria-label="테마 바꾸기">
+            <svg class="iconbtn__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></g></svg>
+            <svg class="iconbtn__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.8 8.8 0 1 0 11 11Z"/></svg>
+          </button>
+          <button class="iconbtn" id="refresh" type="button" aria-label="브리핑 새로 고침">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9" fill="none" stroke-width="1.9" stroke-linecap="round"/><path d="M20 4.6V10h-5.4" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero__body">
+        <div class="char" aria-hidden="true">
+          <svg class="char__svg" viewBox="0 0 128 128" role="img" aria-label="별서리">
+            <defs>
+              <linearGradient id="bodyGrad" gradientUnits="userSpaceOnUse" x1="18" y1="10" x2="112" y2="116">
+                <stop offset="0" stop-color="#8CC0FF"/>
+                <stop offset=".52" stop-color="#4A8DF8"/>
+                <stop offset="1" stop-color="#2059DA"/>
+              </linearGradient>
+              <linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="30" y1="14" x2="42" y2="70">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/>
+                <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+              </linearGradient>
+              <radialGradient id="aura" cx=".5" cy=".45" r=".5">
+                <stop offset="0" stop-color="#9EC8FF" stop-opacity=".45"/>
+                <stop offset="1" stop-color="#9EC8FF" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <circle cx="64" cy="62" r="58" fill="url(#aura)"/>
+            <ellipse class="char__shadow" cx="64" cy="116" rx="33" ry="5.4" fill="#0B2A66" opacity=".16"/>
+
+            <g class="char__float">
+              <g class="char__body">
+                <rect x="18" y="12" width="36" height="90" rx="18" fill="url(#bodyGrad)"/>
+                <rect x="74" y="12" width="36" height="90" rx="18" fill="url(#bodyGrad)"/>
+                <rect x="18" y="66" width="92" height="36" rx="18" fill="url(#bodyGrad)"/>
+                <rect x="26" y="18" width="9" height="52" rx="4.5" fill="url(#sheen)"/>
+              </g>
+
+              <g class="char__eyes">
+                <ellipse cx="36" cy="46" rx="8.2" ry="9.4" fill="#F7FBFF"/>
+                <ellipse cx="92" cy="46" rx="8.2" ry="9.4" fill="#F7FBFF"/>
+                <circle cx="37.6" cy="47" r="4.7" fill="#112B60"/>
+                <circle cx="90.4" cy="47" r="4.7" fill="#112B60"/>
+                <circle cx="39.4" cy="44.2" r="1.7" fill="#FFFFFF"/>
+                <circle cx="92.2" cy="44.2" r="1.7" fill="#FFFFFF"/>
+              </g>
+
+              <ellipse cx="25.5" cy="89" rx="6.6" ry="4.2" fill="#FDA4AF" opacity=".7"/>
+              <ellipse cx="102.5" cy="89" rx="6.6" ry="4.2" fill="#FDA4AF" opacity=".7"/>
+              <path class="char__mouth" d="M55.5 84.5c3 5.6 14 5.6 17 0" fill="none" stroke="#F7FBFF" stroke-width="4.2" stroke-linecap="round"/>
+
+              <g class="char__star char__star--big">
+                <path d="M113 4.5l2.2 7.3 7.3 2.2-7.3 2.2-2.2 7.3-2.2-7.3-7.3-2.2 7.3-2.2z" fill="#FDE68A"/>
+              </g>
+              <g class="char__star char__star--small">
+                <path d="M14 20l1.4 4.6 4.6 1.4-4.6 1.4-1.4 4.6-1.4-4.6L8 26l4.6-1.4z" fill="#BFDBFE" opacity=".9"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="speech">
+          <p class="speech__greeting" id="greeting">수민 님, 오늘 하루 정리해 왔어요</p>
+          <p class="speech__message" id="message">브리핑을 불러오는 중이에요…</p>
+        </div>
+      </div>
+
+      <p class="hero__meta">
+        <span id="updated">마지막 업데이트 확인 중</span>
+        <span class="hero__dot" aria-hidden="true"></span>
+        <span id="today">오늘</span>
+      </p>
+    </header>
+
+    <div class="focus" id="focus" hidden></div>
+
+    <main class="feed" id="feed" aria-live="polite" aria-busy="true">
+      <section class="card skeleton" aria-hidden="true">
+        <div class="skeleton__head"><span class="skeleton__tile"></span><span class="skeleton__bar"></span></div>
+        <div class="skeleton__row"></div>
+        <div class="skeleton__row"></div>
+      </section>
+      <section class="card skeleton" aria-hidden="true">
+        <div class="skeleton__head"><span class="skeleton__tile"></span><span class="skeleton__bar"></span></div>
+        <div class="skeleton__row"></div>
+        <div class="skeleton__row"></div>
+      </section>
+    </main>
+
+    <section class="card install" id="install-card" hidden>
+      <div class="install__body">
+        <div>
+          <p class="install__title">홈 화면에 추가하면 앱처럼 열려요</p>
+          <p class="install__hint" id="install-hint">크롬 오른쪽 위 ⋮ → <b>홈 화면에 추가</b></p>
+        </div>
+        <button class="btn" id="install-btn" type="button" hidden>추가하기</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p id="foot-note">별서리가 매일 아침 이 화면을 새로 채워요.</p>
+      <p class="foot__mark">별서리 · 너의 AI 비서</p>
+    </footer>
+
+    <noscript>
+      <p class="noscript">브리핑을 보려면 자바스크립트를 켜 주세요.</p>
+    </noscript>
+  </div>
+
+  <script src="default-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

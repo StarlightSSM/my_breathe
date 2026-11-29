@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="별서리">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="128" y2="128">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#C9DDFF"/>
+    </linearGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="22" y1="16" x2="106" y2="112">
+      <stop offset="0" stop-color="#8CC0FF"/>
+      <stop offset=".52" stop-color="#4A8DF8"/>
+      <stop offset="1" stop-color="#2059DA"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <g>
+    <rect x="26" y="24" width="30" height="76" rx="15" fill="url(#body)"/>
+    <rect x="72" y="24" width="30" height="76" rx="15" fill="url(#body)"/>
+    <rect x="26" y="70" width="76" height="30" rx="15" fill="url(#body)"/>
+    <ellipse cx="41" cy="52" rx="7" ry="8" fill="#F7FBFF"/>
+    <ellipse cx="87" cy="52" rx="7" ry="8" fill="#F7FBFF"/>
+    <circle cx="42.4" cy="53" r="4" fill="#112B60"/>
+    <circle cx="85.6" cy="53" r="4" fill="#112B60"/>
+    <ellipse cx="33" cy="84" rx="5" ry="3.2" fill="#FDA4AF" opacity=".7"/>
+    <ellipse cx="95" cy="84" rx="5" ry="3.2" fill="#FDA4AF" opacity=".7"/>
+    <path d="M57 82.6c2.6 4.6 11.4 4.6 14 0" fill="none" stroke="#F7FBFF" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M108 12l1.9 6.1 6.1 1.9-6.1 1.9-1.9 6.1-1.9-6.1-6.1-1.9 6.1-1.9z" fill="#FBBF24"/>
+  </g>
+</svg>
