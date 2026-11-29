@@ -1,7 +1,7 @@
 /* 별서리 브리핑 서비스 워커
    - 앱 껍데기는 캐시 우선(오프라인에서도 열림)
    - data.json 은 네트워크 우선(새 브리핑이 있으면 바로 반영, 없으면 캐시) */
-var CACHE = 'byeolseori-v2';
+var CACHE = 'byeolseori-v3';
 var SHELL = [
   './',
   './index.html',

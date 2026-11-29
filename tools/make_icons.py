@@ -86,7 +86,7 @@ def build(size, maskable=False):
         def cx(v):
             return v * scale
 
-    body_boxes = [(13, 10, 47, 102), (81, 10, 115, 102), (13, 66, 115, 102)]
+    body_boxes = [(13, 12, 47, 102), (81, 12, 115, 102), (13, 56, 115, 102)]
     mask = Image.new("L", (S, S), 0)
     d = ImageDraw.Draw(mask)
     for box in body_boxes:
@@ -103,17 +103,17 @@ def build(size, maskable=False):
 
     # 눈
     for ex in (30, 98):
-        d.ellipse([cx(ex - 7.8), cx(35.8), cx(ex + 7.8), cx(54.2)], fill=EYE_WHITE + (255,))
+        d.ellipse([cx(ex - 7.6), cx(27.1), cx(ex + 7.6), cx(44.9)], fill=EYE_WHITE + (255,))
     for px, gx in ((31.5, 32.7), (96.5, 97.7)):
-        d.ellipse([cx(px - 4.5), cx(41.5), cx(px + 4.5), cx(50.5)], fill=PUPIL + (255,))
-        d.ellipse([cx(gx - 1.6), cx(41.6), cx(gx + 1.6), cx(44.8)], fill=(255, 255, 255, 235))
+        d.ellipse([cx(px - 4.5), cx(32.5), cx(px + 4.5), cx(41.5)], fill=PUPIL + (255,))
+        d.ellipse([cx(gx - 1.6), cx(32.6), cx(gx + 1.6), cx(35.8)], fill=(255, 255, 255, 235))
 
     # 볼
     for bx in (26, 102):
-        d.ellipse([cx(bx - 5.2), cx(84.9), cx(bx + 5.2), cx(93.1)], fill=CHEEK + (150,))
+        d.ellipse([cx(bx - 5.0), cx(76.0), cx(bx + 5.0), cx(84.0)], fill=CHEEK + (150,))
 
     # 입 (둥근 선)
-    pts = bezier((56, 84.5), (64, 90.9), (72, 84.5))
+    pts = bezier((56, 76.5), (64, 82.9), (72, 76.5))
     r = 1.9
     for (x, y) in pts:
         d.ellipse([cx(x) - r * scale * shrink, cx(y) - r * scale * shrink,
