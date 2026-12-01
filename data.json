@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-01T07:25:00+09:00",
-  "date_label": "12월 1일 화요일",
-  "headline": "2026년 12월 1일 화요일",
-  "greeting": "수민 님, 12월 첫날 브리핑이에요",
-  "message": "오늘 오후 4·5시 청약 발표 3건이 떠요! 화요일 연강 날이라 마스크 꼭 챙기시고, 저녁은 가볍게 쉬세요.",
+  "generated_at": "2026-12-02T07:20:00+09:00",
+  "date_label": "12월 2일 수요일",
+  "headline": "2026년 12월 2일 수요일",
+  "greeting": "수민 님, 수요일 아침 브리핑이에요",
+  "message": "오늘은 종일 비어 있는 집중 날! 오후 1시·5시 청약 발표 2건은 제가 바로 확인해서 알려드릴게요.",
   "focus": [
-    { "label": "청약 발표", "value": "3건", "tone": "soon" },
-    { "label": "오늘 연강", "value": "10:30~", "tone": "wait" },
-    { "label": "초미세먼지", "value": "나쁨", "tone": "urgent" }
+    { "label": "청약 발표", "value": "2건", "tone": "soon" },
+    { "label": "서류 마감", "value": "12/6", "tone": "urgent" },
+    { "label": "밤부터 비", "value": "75%", "tone": "wait" }
   ],
   "sections": [
     {
       "id": "weather",
-      "icon": "🌤️",
+      "icon": "🌧️",
       "title": "날씨 & 동네 소식",
-      "summary": "하늘은 맑고 낮엔 12°지만 초미세먼지가 나쁨이에요. 마스크 챙기세요!",
+      "summary": "낮엔 12~13°로 포근하지만 자정부터 비가 오고, 1호선·경의중앙선 지연이 잦아요.",
       "items": [
         {
           "type": "place",
           "name": "무악동",
-          "temp": "4° ~ 12°",
-          "condition": "맑음",
-          "badges": [{ "text": "초미세먼지 나쁨", "tone": "urgent" }],
+          "temp": "3° ~ 12°",
+          "condition": "흐림 · 밤 비",
+          "badges": [{ "text": "미세먼지 좋음", "tone": "ok" }],
           "bullets": [
-            "PM10 103 · PM2.5 62 (1시간 등급 나쁨)",
-            "서대문형무소역사관 《붉은 벽돌집》 전시 (~12/31)"
+            "10:30~12:00 당주동 KB국민카드 앞 집회(300명)",
+            "서울광장 스케이트장 12/18 개장 (1시간 1,000원)"
           ]
         },
         {
           "type": "place",
           "name": "회기동",
-          "temp": "3° ~ 12°",
-          "condition": "맑음",
+          "temp": "3° ~ 13°",
+          "condition": "흐림 · 밤 비",
           "badges": [
-            { "text": "초미세먼지 나쁨", "tone": "urgent" },
-            { "text": "주차 통제 예고", "tone": "soon" }
+            { "text": "미세먼지 좋음~보통", "tone": "ok" },
+            { "text": "열차 지연 주의", "tone": "urgent" }
           ],
           "bullets": [
-            "평화의전당 콘서트 대관으로 12/3 부분 · 12/4~7 전면 주차통제",
-            "미대 제58회 졸업전시회 내일(12/2) 종료 (KUMA미술관)",
-            "19:30~20:30 청량리역 돌계단 일대 집회(500명)"
+            "철도노조 준법투쟁 7일차(~12/4)로 1호선·경의중앙선 20분 이상 지연 잦음",
+            "경희대 미대 제58회 졸업전시 오늘(12/2) 마지막 날 (KUMA미술관)",
+            "평화의전당 콘서트 대관으로 12/3 부분 · 12/4~7 전면 주차통제"
           ]
         }
       ]
@@ -47,82 +47,75 @@
     {
       "id": "today",
       "icon": "📌",
-      "title": "오늘 일정 & 발표",
-      "summary": "연강 두 개 듣고 나면 오후 4시부터 청약 결과가 나와요.",
+      "title": "오늘 일정 & 이번 주 마감",
+      "summary": "고정 수업·근무 없는 수요일이에요. 발표 확인과 서류 준비에 딱 좋아요.",
       "items": [
         {
           "type": "todo",
-          "when": "10:30~13:00",
-          "title": "인공지능 강의",
-          "detail": "오전 수업 (기말부터 스마트안경·반지 반입도 부정행위 강화 참고)",
-          "badge": { "text": "수업", "tone": "wait" }
-        },
-        {
-          "type": "todo",
-          "when": "14:00~16:45",
-          "title": "네트워크과학및응용 강의",
-          "detail": "오후 연강",
-          "badge": { "text": "수업", "tone": "wait" }
-        },
-        {
-          "type": "todo",
-          "when": "16:00 발표",
-          "title": "회기역 하트리움 청약 발표",
-          "detail": "16:05에 별서리가 결과 확인해 드려요",
+          "when": "13:00 발표",
+          "title": "왕십리역 라봄성동 청약 발표",
+          "detail": "13:05에 별서리가 결과 확인해 드려요",
           "badge": { "text": "발표", "tone": "soon" }
         },
         {
           "type": "todo",
           "when": "17:00 발표",
-          "title": "연신내 더스튜디오163 · 루미노816 발표",
+          "title": "청량리역 퀸즈W 청약 발표",
           "detail": "17:05에 별서리가 결과 확인해 드려요",
           "badge": { "text": "발표", "tone": "soon" }
         },
         {
           "type": "todo",
-          "when": "~12/2 내일",
-          "title": "동계방학 조교 근무 가능 시간 제출",
-          "detail": "못 가시는 요일만 알려주시면 메일 표 바로 채워 드려요",
-          "badge": { "text": "내일 마감", "tone": "urgent" }
+          "when": "12/2~12/6",
+          "title": "[WYD] 2027 성수 팝업 홍보관",
+          "detail": "성수동 카페 517랩 (11:00~21:00)",
+          "badge": { "text": "전시", "tone": "ok" }
         },
         {
           "type": "todo",
-          "when": "선착순 100명",
-          "title": "일반대학원 총학생회 12월 간식 지원",
-          "detail": "자치회비 납부자 대상 · 마감 12/7 (수령 12/9~10 본관 415호)",
-          "badge": { "text": "선착순", "tone": "ok" }
+          "when": "~12/6 일",
+          "title": "연신내 더스튜디오 163 서류 제출",
+          "detail": "17A(803호) 예비당첨 2번 · 구글 폼 제출 마감",
+          "badge": { "text": "D-4", "tone": "urgent" }
+        },
+        {
+          "type": "todo",
+          "when": "~12/16",
+          "title": "Dropbox 용량 초과 정리",
+          "detail": "기한 내 미조치 시 파일 삭제 안내 도착",
+          "badge": { "text": "주의", "tone": "urgent" }
         }
       ]
     },
     {
       "id": "work",
       "icon": "💼",
-      "title": "지원 · 외주 & 처리 현황",
-      "summary": "회신 대기 건들은 별서리가 계속 지켜보고 있어요.",
+      "title": "프로젝트 · 지원 현황",
+      "summary": "밤사이 school-eodiga 운영 서버가 열렸고, 지원·체험단 건들은 대기 중이에요.",
       "items": [
         {
           "type": "status",
-          "title": "Welo Data (Project Sceptrum)",
-          "detail": "티켓·담당자 메일 재지원 회신 2시간마다 감시 중",
-          "badge": { "text": "감시 중", "tone": "wait" }
+          "title": "school-eodiga 운영 서버 & GEO 진단",
+          "detail": "school-eodiga.duckdns.org 가동 확인 · GEO 진단 보고서(.docx) 수신",
+          "badge": { "text": "오픈", "tone": "ok" }
         },
         {
           "type": "status",
-          "title": "이빗 (EBIT) · 프리모아 · 위시켓",
-          "detail": "심사 결과 및 클라이언트 회신 대기",
+          "title": "Welo Data · 이빗 · 프리모아 · 위시켓",
+          "detail": "심사 결과 및 클라이언트 회신 감시 중",
           "badge": { "text": "대기", "tone": "wait" }
         },
         {
           "type": "status",
-          "title": "Outlier 1분 영상 · Mercor 인터뷰",
-          "detail": "여유 있으실 때 직접 진행 필요",
-          "badge": { "text": "직접", "tone": "soon" }
+          "title": "파우더룸 · 스타일씨 · 리뷰노트 체험단",
+          "detail": "내일(12/3)부터 순차 발표 확인 예정",
+          "badge": { "text": "12/3~", "tone": "soon" }
         },
         {
           "type": "status",
-          "title": "개인정보 포털 (itemmania)",
-          "detail": "회원탈퇴 완료 결정통지 도착",
-          "badge": { "text": "완료", "tone": "ok" }
+          "title": "Alignerr Zara · Mercor · Outlier",
+          "detail": "여유 있으실 때 직접 인터뷰/영상 진행",
+          "badge": { "text": "직접", "tone": "soon" }
         }
       ]
     }
