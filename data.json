@@ -1,45 +1,44 @@
 {
-  "generated_at": "2026-12-02T07:20:00+09:00",
-  "date_label": "12월 2일 수요일",
-  "headline": "2026년 12월 2일 수요일",
-  "greeting": "수민 님, 수요일 아침 브리핑이에요",
-  "message": "오늘은 종일 비어 있는 집중 날! 오후 1시·5시 청약 발표 2건은 제가 바로 확인해서 알려드릴게요.",
+  "generated_at": "2026-12-03T08:44:00+09:00",
+  "date_label": "12월 3일 목요일",
+  "headline": "2026년 12월 3일 목요일",
+  "greeting": "수민 님, 목요일 아침 브리핑이에요",
+  "message": "오전엔 이슬비 조금 내리다 오후엔 맑아져요! 조교 근무일이라 점심시간(11:45~13:00)에 브리핑 챙기시기 좋아요.",
   "focus": [
-    { "label": "청약 발표", "value": "2건", "tone": "soon" },
-    { "label": "서류 마감", "value": "12/6", "tone": "urgent" },
-    { "label": "밤부터 비", "value": "75%", "tone": "wait" }
+    { "label": "조교 근무", "value": "08:45~17:00", "tone": "ok" },
+    { "label": "총학·더스튜디오", "value": "12/4 · 12/6", "tone": "urgent" },
+    { "label": "오전 이슬비", "value": "9~11°", "tone": "wait" }
   ],
   "sections": [
     {
       "id": "weather",
-      "icon": "🌧️",
+      "icon": "🌦️",
       "title": "날씨 & 동네 소식",
-      "summary": "낮엔 12~13°로 포근하지만 자정부터 비가 오고, 1호선·경의중앙선 지연이 잦아요.",
+      "summary": "10시까지 이슬비 조금 뒤 오후엔 맑고 선선해요(9~11°). 미세먼지는 좋음~보통.",
       "items": [
         {
           "type": "place",
           "name": "무악동",
-          "temp": "3° ~ 12°",
-          "condition": "흐림 · 밤 비",
-          "badges": [{ "text": "미세먼지 좋음", "tone": "ok" }],
+          "temp": "4° ~ 11°",
+          "condition": "오전 이슬비 · 오후 맑음",
+          "badges": [{ "text": "미세먼지 좋음~보통", "tone": "ok" }],
           "bullets": [
-            "10:30~12:00 당주동 KB국민카드 앞 집회(300명)",
-            "서울광장 스케이트장 12/18 개장 (1시간 1,000원)"
+            "종로 인사동 아리수갤러리 '2026 종로 경공방 특별전' (~12/7, 무료)",
+            "12/31까지 보신각 등 서울 12월 연말 행사 순차 진행"
           ]
         },
         {
           "type": "place",
           "name": "회기동",
-          "temp": "3° ~ 13°",
-          "condition": "흐림 · 밤 비",
+          "temp": "4° ~ 11°",
+          "condition": "오전 이슬비 · 오후 맑음",
           "badges": [
             { "text": "미세먼지 좋음~보통", "tone": "ok" },
-            { "text": "열차 지연 주의", "tone": "urgent" }
+            { "text": "교내 주차통제", "tone": "wait" }
           ],
           "bullets": [
-            "철도노조 준법투쟁 7일차(~12/4)로 1호선·경의중앙선 20분 이상 지연 잦음",
-            "경희대 미대 제58회 졸업전시 오늘(12/2) 마지막 날 (KUMA미술관)",
-            "평화의전당 콘서트 대관으로 12/3 부분 · 12/4~7 전면 주차통제"
+            "평화의전당 콘서트 대관으로 오늘(12/3) 부분 · 12/4~7 전면 주차통제",
+            "12/5(토) 07:00~18:00 미원관 삼거리~미대관 위험수목 정비공사"
           ]
         }
       ]
@@ -48,74 +47,74 @@
       "id": "today",
       "icon": "📌",
       "title": "오늘 일정 & 이번 주 마감",
-      "summary": "고정 수업·근무 없는 수요일이에요. 발표 확인과 서류 준비에 딱 좋아요.",
+      "summary": "오전·오후 조교 근무가 있고, 내일·주말 마감 일정이 다가오고 있어요.",
       "items": [
         {
           "type": "todo",
-          "when": "13:00 발표",
-          "title": "왕십리역 라봄성동 청약 발표",
-          "detail": "13:05에 별서리가 결과 확인해 드려요",
-          "badge": { "text": "발표", "tone": "soon" }
+          "when": "08:45~17:00",
+          "title": "정보처 조교 근무 (오전/오후)",
+          "detail": "점심시간 11:45~13:00 사이 브리핑·논문 확인 추천",
+          "badge": { "text": "근무", "tone": "ok" }
         },
         {
           "type": "todo",
-          "when": "17:00 발표",
-          "title": "청량리역 퀸즈W 청약 발표",
-          "detail": "17:05에 별서리가 결과 확인해 드려요",
-          "badge": { "text": "발표", "tone": "soon" }
+          "when": "오늘 10:05~",
+          "title": "무료체험단 · 퀸즈W 발표 확인",
+          "detail": "10:05 체험단 당첨 확인 및 청량리역 퀸즈W 공홈 재확인",
+          "badge": { "text": "확인", "tone": "soon" }
         },
         {
           "type": "todo",
-          "when": "12/2~12/6",
-          "title": "[WYD] 2027 성수 팝업 홍보관",
-          "detail": "성수동 카페 517랩 (11:00~21:00)",
-          "badge": { "text": "전시", "tone": "ok" }
+          "when": "~12/4 금",
+          "title": "일반대학원 총학생회 임원 지원",
+          "detail": "노션에 등록된 내일 마감 일정",
+          "badge": { "text": "D-1", "tone": "urgent" }
         },
         {
           "type": "todo",
           "when": "~12/6 일",
           "title": "연신내 더스튜디오 163 서류 제출",
-          "detail": "17A(803호) 예비당첨 2번 · 구글 폼 제출 마감",
-          "badge": { "text": "D-4", "tone": "urgent" }
+          "detail": "예비당첨 2번 · 모든 서류를 1개 PDF로 합쳐 구글 폼 제출",
+          "badge": { "text": "D-3", "tone": "urgent" }
         },
         {
           "type": "todo",
-          "when": "~12/16",
-          "title": "Dropbox 용량 초과 정리",
-          "detail": "기한 내 미조치 시 파일 삭제 안내 도착",
-          "badge": { "text": "주의", "tone": "urgent" }
+          "when": "~12/6 일",
+          "title": "네이버 동계 인턴십 지원",
+          "detail": "노션에 등록된 마감 일정",
+          "badge": { "text": "D-3", "tone": "soon" }
         }
       ]
     },
     {
       "id": "work",
       "icon": "💼",
-      "title": "프로젝트 · 지원 현황",
-      "summary": "밤사이 school-eodiga 운영 서버가 열렸고, 지원·체험단 건들은 대기 중이에요.",
+      "title": "밤사이 소식 & 진행 현황",
+      "summary": "e2e-oracle-lab PR #3 머지 확인! 구글 연동 일시 장애로 지메일·캘린더는 복구 후 추가 반영 예정이에요.",
       "items": [
         {
           "type": "status",
-          "title": "school-eodiga 운영 서버 & GEO 진단",
-          "detail": "school-eodiga.duckdns.org 가동 확인 · GEO 진단 보고서(.docx) 수신",
-          "badge": { "text": "오픈", "tone": "ok" }
+          "title": "e2e-oracle-lab PR #3 머지",
+          "detail": "Stage 2 평가·집계·사람 검증 파이프라인 반영 완료",
+          "badge": { "text": "완료", "tone": "ok" }
         },
         {
           "type": "status",
-          "title": "Welo Data · 이빗 · 프리모아 · 위시켓",
-          "detail": "심사 결과 및 클라이언트 회신 감시 중",
-          "badge": { "text": "대기", "tone": "wait" }
+          "title": "구글 로그인 보안 알림 (12/2 16:52)",
+          "detail": "SM-S938N 기기 새 로그인 안내 — 본인 기기 여부만 확인",
+          "badge": { "text": "확인", "tone": "soon" }
         },
         {
           "type": "status",
-          "title": "파우더룸 · 스타일씨 · 리뷰노트 체험단",
-          "detail": "내일(12/3)부터 순차 발표 확인 예정",
-          "badge": { "text": "12/3~", "tone": "soon" }
+          "title": "Daum 검색 API 종료 공지",
+          "detail": "2027-01-02 신규 중단 · 04-02 종료 (school-eodiga 참고)",
+          "badge": { "text": "참고", "tone": "muted" }
         },
         {
           "type": "status",
-          "title": "Alignerr Zara · Mercor · Outlier",
-          "detail": "여유 있으실 때 직접 인터뷰/영상 진행",
-          "badge": { "text": "직접", "tone": "soon" }
+          "title": "어도비 스톡 AI 이미지 2장",
+          "detail": "심사 중(In review) · W-8BEN 세금 서류 서명 남음",
+          "badge": { "text": "심사중", "tone": "wait" }
         }
       ]
     }
