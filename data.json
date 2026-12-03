@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:44:00+09:00",
+  "generated_at": "2026-12-03T09:12:00+09:00",
   "date_label": "12월 3일 목요일",
   "headline": "2026년 12월 3일 목요일",
   "greeting": "수민 님, 목요일 아침 브리핑이에요",
@@ -65,10 +65,17 @@
         },
         {
           "type": "todo",
-          "when": "~12/4 금",
-          "title": "일반대학원 총학생회 임원 지원",
-          "detail": "노션에 등록된 내일 마감 일정",
+          "when": "12/4 금 18:00",
+          "title": "마포구 연남동 청년 공동체주택 마감 · LH수서1 발표(17:00)",
+          "detail": "구글 캘린더 일정 — 내일 오후 5시 LH수서1 발표, 6시 연남동 마감",
           "badge": { "text": "D-1", "tone": "urgent" }
+        },
+        {
+          "type": "todo",
+          "when": "~종강 (공식메일)",
+          "title": "일반대학원 총학생회 임원 지원",
+          "detail": "노션엔 12/4이나 공식 메일 기준 종강까지 접수 (khugs@khu.ac.kr)",
+          "badge": { "text": "여유", "tone": "ok" }
         },
         {
           "type": "todo",
@@ -90,7 +97,7 @@
       "id": "work",
       "icon": "💼",
       "title": "밤사이 소식 & 진행 현황",
-      "summary": "e2e-oracle-lab PR #3 머지 확인! 구글 연동 일시 장애로 지메일·캘린더는 복구 후 추가 반영 예정이에요.",
+      "summary": "지메일·캘린더 복구 확인 완료! n8n Meetup 승인(12/10)과 총학생회 공식 마감(종강까지) 등을 반영했어요.",
       "items": [
         {
           "type": "status",
@@ -112,9 +119,15 @@
         },
         {
           "type": "status",
-          "title": "어도비 스톡 AI 이미지 2장",
-          "detail": "심사 중(In review) · W-8BEN 세금 서류 서명 남음",
-          "badge": { "text": "심사중", "tone": "wait" }
+          "title": "어도비 스톡 AI 이미지 2장 · W-8BEN",
+          "detail": "심사 중(In review) · W-8BEN 전자서명 요청 메일(Acrobat Sign) 미서명",
+          "badge": { "text": "서명필요", "tone": "soon" }
+        },
+        {
+          "type": "status",
+          "title": "n8n Meetup Seoul 승인 (12/10 18:30)",
+          "detail": "MARU360 확정 메일 도착 · 불참 시 Luma 취소 요청",
+          "badge": { "text": "승인", "tone": "ok" }
         }
       ]
     }
